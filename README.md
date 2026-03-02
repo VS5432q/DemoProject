@@ -1,0 +1,1 @@
+This is a Demo Project where we implemented a serverless pipeline where Terraform Cloud provisions AWS infrastructure including Lambda, S3, and CodePipeline. The Lambda code is deployed via CodePipeline triggered from GitHub commits, ensuring separation of infrastructure and application deployment.
